@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ağaç.company | أثاث عصري</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,sans-serif;
+}
+
+body{
+background:#f7f5f1;
+color:#333;
+}
+
+header{
+background:#fff;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+color:#4f5f2b;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+.hero{
+padding:80px 8%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:50px;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:50px;
+color:#4f5f2b;
+margin-bottom:20px;
+}
+
+.hero-text p{
+line-height:2;
+margin-bottom:25px;
+font-size:18px;
+}
+
+.btn{
+background:#4f5f2b;
+color:white;
+padding:15px 30px;
+border-radius:10px;
+text-decoration:none;
+display:inline-block;
+}
+
+.hero img{
+width:500px;
+max-width:100%;
+height:380px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 8px 25px rgba(0,0,0,.15);
+}
+
+.section{
+padding:70px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:35px;
+margin-bottom:40px;
+color:#4f5f2b;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.service{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+text-align:center;
+}
+
+.service h3{
+margin-bottom:12px;
+}
+
+
+.slider{
+position:relative;
+overflow:hidden;
+width:100%;
+padding:10px 0;
+direction:ltr;
+}
+
+.slider-track{
+display:flex;
+gap:20px;
+transition:transform .5s ease;
+will-change:transform;
+}
+
+.slider-track img{
+min-width:350px;
+height:280px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+background:#ddd;
+}
+
+.slide-btn{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+border:none;
+width:50px;
+height:50px;
+border-radius:50%;
+background:#4f5f2b;
+color:white;
+font-size:30px;
+cursor:pointer;
+z-index:10;
+}
+
+.slide-btn:hover{
+background:#39451f;
+}
+
+.right{
+right:10px;
+}
+
+.left{
+left:10px;
+}
+
+footer{
+background:#4f5f2b;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:50px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+left:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+z-index:200;
+}
+
+@media(max-width:768px){
+header{
+padding:15px 5%;
+}
+
+.logo{
+font-size:24px;
+}
+
+nav ul{
+display:none;
+}
+
+.hero{
+flex-direction:column;
+padding:50px 5%;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:34px;
+}
+
+.hero img{
+width:100%;
+height:260px;
+}
+
+.section{
+padding:50px 5%;
+}
+
+.section-title{
+font-size:28px;
+}
+
+.slider-track img{
+min-width:280px;
+height:220px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Ağaç.company</div>
+
+<nav>
+<ul>
+<li><a href="#">الرئيسية</a></li>
+<li><a href="#products">منتجاتنا</a></li>
+<li><a href="#services">خدماتنا</a></li>
+<li><a href="#contact">تواصل معنا</a></li>
+<li><a href="about.html">من نحن</a></li>
+
+
+
+
+
+
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>أثاث عصري بتصاميم مميزة</h1>
+
+<p>
+نقدم أفضل الكراسي والطاولات والأثاث المكتبي
+وخدمات التفصيل حسب الطلب بأعلى جودة.
+</p>
+
+<a href="https://wa.me/9647766226262" class="btn">
+اطلب الآن
+</a>
+</div>
+
+<img src="./images/1.jpeg" alt="أثاث Ağaç.company">
+</section>
+
+<section class="section" id="services">
+<h2 class="section-title">خدماتنا</h2>
+
+<div class="services">
+<div class="service">
+<h3>🪑 الكراسي</h3>
+<p>تصاميم حديثة ومريحة.</p>
+</div>
+
+<div class="service">
+<h3>🪵 الطاولات</h3>
+<p>طاولات منزلية ومكتبية.</p>
+</div>
+
+<div class="service">
+<h3>🏢 الأثاث المكتبي</h3>
+<p>حلول متكاملة للمكاتب.</p>
+</div>
+
+<div class="service">
+<h3>✨ التفصيل حسب الطلب</h3>
+<p>تصميم وتنفيذ حسب رغبتك.</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="products">
+<h2 class="section-title">معرض الصور</h2>
+
+<div class="slider">
+<button class="slide-btn right" onclick="moveSlide(1)">❯</button>
+
+<div class="slider-track" id="sliderTrack">
+<img src="./images/1.jpeg" alt="منتج 1">
+<img src="./images/2.jpeg" alt="منتج 2">
+<img src="./images/3.jpeg" alt="منتج 3">
+<img src="./images/4.jpeg" alt="منتج 4">
+<img src="./images/5.jpeg" alt="منتج 5">
+<img src="./images/6.jpeg" alt="منتج 6">
+<img src="./images/7.jpeg" alt="منتج 7">
+<img src="./images/8.jpeg" alt="منتج 8">
+<img src="./images/9.jpeg" alt="منتج 9">
+<img src="./images/10.jpeg" alt="منتج 10">
+<img src="./images/11.jpeg" alt="منتج 11">
+<img src="./images/12.jpeg" alt="منتج 12">
+<img src="./images/13.jpeg" alt="منتج 13">
+<img src="./images/14.jpeg" alt="منتج 14">
+<img src="./images/15.jpeg" alt="منتج 15">
+<img src="./images/16.jpeg" alt="منتج 16">
+<img src="./images/17.jpeg" alt="منتج 17">
+<img src="./images/18.jpeg" alt="منتج 18">
+<img src="./images/19.jpeg" alt="منتج 19">
+<img src="./images/20.jpeg" alt="منتج 20">
+</div>
+
+<button class="slide-btn left" onclick="moveSlide(-1)">❮</button>
+</div>
+</section>
+
+<footer id="contact">
+<h2>Ağaç.company</h2>
+<br>
+<p>أربيل - العراق</p>
+<br>
+<p>07766226262</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/9647766226262">
+واتساب
+</a>
+
+<script>
+let currentSlide = 0;
+
+function moveSlide(direction){
+const track = document.getElementById("sliderTrack");
+const images = track.querySelectorAll("img");
+
+if(images.length === 0){
+return;
+}
+
+const imageWidth = images[0].offsetWidth + 20;
+const visibleWidth = document.querySelector(".slider").offsetWidth;
+const totalWidth = track.scrollWidth;
+const maxSlide = Math.ceil((totalWidth - visibleWidth) / imageWidth);
+
+currentSlide += direction;
+
+if(currentSlide < 0){
+currentSlide = maxSlide;
+}
+
+if(currentSlide > maxSlide){
+currentSlide = 0;
+}
+
+track.style.transform = `translateX(-${currentSlide * imageWidth}px)`;
+}
+
+setInterval(function(){
+moveSlide(1);
+},3000);
+</script>
+
+</body>
+</html>
